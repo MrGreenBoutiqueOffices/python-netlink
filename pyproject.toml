@@ -36,7 +36,7 @@ dev = [
   "coverage[toml]==7.18.0",
   "pre_commit_hooks==6.0.0",
   "prek==0.6.1",
-  "pylint==4.1.5",
+  "pylint==4.2.0",
   "pytest==9.2.0",
   "pytest_asyncio==1.5.0",
   "pytest_cov==7.1.0",
