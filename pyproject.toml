@@ -40,7 +40,7 @@ dev = [
   "pytest==9.2.0",
   "pytest_asyncio==1.5.0",
   "pytest_cov==7.1.0",
-  "python-dotenv==1.2.4",
+  "python-dotenv==1.2.5",
   "ruff==0.17.8",
   "syrupy==7.0.4",
   "ty==1.5.0",
